@@ -2,3 +2,5 @@ figuras-acad/
 __pycache__/
 v8/_a_*
 v8/ac*.png
+figuras-v8/
+v8/_*
